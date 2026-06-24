@@ -1,3 +1,10 @@
+/*
+ * Name: BMP280Sensor.cpp
+ * Use: Implementation of the BMP280 barometer and altitude sensor driver.
+ * Version: 4.0.0
+ * Created by: Durvesh Pathak dp676@cornell.edu
+ */
+
 /**
  * ============================================================
  *  BMP280Sensor.cpp — BMP280 Barometer / Altitude Subsystem
