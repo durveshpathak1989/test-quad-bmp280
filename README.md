@@ -1,5 +1,9 @@
 # Test Quad BMP280 Library
 
+## Explain It Simply
+
+This module reads air pressure, like a tiny weather station. Because air pressure changes with height, the drone can use it to guess if it is going up or down.
+
 This library reads pressure, temperature, and estimated altitude from a BMP280 over I2C.
 
 ## Pin Map

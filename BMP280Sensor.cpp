@@ -5,7 +5,7 @@
  */
 
 #include "BMP280Sensor.h"
-#include "DebugConfig.h"
+#include "../DebugConfig/DebugConfig.h"
 
 // BMP280 register map
 #define BMP280_REG_ID          0xD0
